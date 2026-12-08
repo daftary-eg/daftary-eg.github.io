@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دفتري: تطبيق الأوردرات</title>
+<meta name="description" content="دفتري: تطبيق مصري للبياعين أونلاين. سجّل أوردراتك، اعرف صافي مكسبك، واحمي نفسك من المرتجع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07080f);--sf:light-dark(#f4f5f9,#12142a);--ink:light-dark(#0d1026,#eef0fb);--mute:light-dark(#5d6285,#a0a5c8);--line:light-dark(#e6e8f0,#23264a);--dark:#0d1026;--brand:#ff5a2c;--brand2:#ff8a3d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+a{color:inherit}
+.in{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:10px}
+nav{position:absolute;inset:0 0 auto;z-index:3;color:#fff}
+nav .in{display:flex;align-items:center;justify-content:space-between;height:76px;gap:12px}
+.lg{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;text-decoration:none}
+.lg i{width:40px;height:40px;border-radius:12px;background:var(--brand);display:grid;place-items:center;font-style:normal}
+.nl{display:flex;gap:22px;font-size:15px}.nl a{text-decoration:none;opacity:.8}.nl a:hover{opacity:1}
+.hero{background:var(--dark);color:#fff;position:relative;overflow:hidden;padding:120px 0 70px}
+.hero::before{content:"";position:absolute;width:780px;height:780px;border-radius:50%;background:radial-gradient(closest-side,rgb(255 90 44/.45),transparent);inset:auto auto -380px -220px}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;position:relative}
+.tag{display:inline-block;font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;background:rgb(255 255 255/.08);color:#ffb89c;margin-bottom:18px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:0 0 18px;font-weight:700;text-wrap:balance}
+h1 em{font-style:normal;color:var(--brand2)}
+.lead{font-size:clamp(17px,2vw,20px);color:#c4c8e4;max-width:34em;margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:0 26px;border-radius:16px;font-weight:600;font-size:18px;text-decoration:none;background:var(--brand);color:#fff;box-shadow:0 10px 30px rgb(255 90 44/.4)}
+.btn svg{width:24px;height:24px}
+.btn.g{background:rgb(255 255 255/.08);box-shadow:none;font-size:16px}
+.meta{margin-top:16px;font-size:14px;color:#8d92b5}
+.phone{justify-self:center;width:min(320px,80vw);aspect-ratio:9/19;border-radius:44px;background:#000;padding:12px;box-shadow:0 40px 80px rgb(0 0 0/.5),0 0 0 1px rgb(255 255 255/.08)}
+.scr{height:100%;border-radius:34px;background:#f4f5f9;overflow:hidden;padding:20px 14px;color:#0d1026;font-size:12px;display:flex;flex-direction:column;gap:10px}
+.sh{display:flex;align-items:center;gap:8px}.sh b{font-size:14px}.sh i{width:30px;height:30px;border-radius:10px;background:#0d1026;color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700;box-shadow:inset 0 -2px 0 var(--brand)}
+.card{background:#0d1026;color:#fff;border-radius:18px;padding:14px;position:relative;overflow:hidden}
+.card::after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:radial-gradient(closest-side,rgb(255 90 44/.55),transparent);inset:auto -40px -80px auto}
+.card small{color:#b9bdd9}.card .n{font-size:30px;font-weight:700;direction:ltr;text-align:right;line-height:1.2}
+.bars{display:flex;align-items:flex-end;gap:3px;height:38px;margin-top:8px}.bars span{flex:1;background:rgb(255 255 255/.18);border-radius:3px}.bars span:first-child{background:var(--brand)}
+.row{background:#fff;border-radius:14px;padding:9px 10px;display:flex;align-items:center;gap:8px}
+.row .a{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;font-weight:700}
+.row .t{flex:1;line-height:1.3}.row .t small{display:block;color:#6b7090}
+.ch{font-size:10px;font-weight:600;padding:1px 7px;border-radius:9px}
+.band{padding:clamp(56px,8vw,96px) 0}
+h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
+.sub{color:var(--mute);max-width:40em;margin:0 0 36px}
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.f{background:var(--sf);border-radius:22px;padding:24px}
+.f .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--dark);color:var(--brand2);margin-bottom:16px}
+.f .ic svg{width:26px;height:26px}
+.f h3{margin:0 0 6px;font-size:19px}.f p{margin:0;color:var(--mute);font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.st{border:1.5px solid var(--line);border-radius:22px;padding:24px;counter-increment:s;background:var(--bg)}
+.st::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:20px;margin-bottom:14px}
+.st h3{margin:0 0 6px;font-size:19px}.st p{margin:0;color:var(--mute);font-size:15.5px}
+.prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:860px}
+.pr{border-radius:24px;padding:28px;background:var(--sf)}
+.pr.pro{background:var(--dark);color:#fff;position:relative;overflow:hidden}
+.pr h3{margin:0;font-size:20px}.pr .p{font-size:46px;font-weight:700;line-height:1.1;margin:10px 0 4px;white-space:nowrap}.pr .p span{font-size:17px;font-weight:500;opacity:.7}
+.pr ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px}
+.pr li::before{content:"✓";color:var(--brand);font-weight:700;margin-inline-end:8px}
+.pr .note{font-size:14px;opacity:.75;margin-top:16px}
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;min-height:52px;display:flex;align-items:center;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-inline-start:auto;font-size:24px;color:var(--brand)}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 16px;color:var(--mute)}
+.final{background:var(--dark);color:#fff;text-align:center}
+.final p{color:#c4c8e4;margin:0 auto 26px;max-width:32em}
+footer{background:var(--dark);color:#8d92b5;font-size:14px;border-top:1px solid rgb(255 255 255/.08)}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:24px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+@media(max-width:900px){.feats{grid-template-columns:repeat(2,minmax(0,1fr))}.hg{grid-template-columns:1fr}.phone{width:min(280px,72vw)}.nl{display:none}}
+@media(max-width:600px){.feats,.steps,.prices{grid-template-columns:1fr}.hero{padding-top:100px}.btn{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<nav><div class="in"><a class="lg" href="#top"><i>د</i>دفتري</a><div class="nl"><a href="#features">المميزات</a><a href="#install">التثبيت</a><a href="#pricing">الأسعار</a><a href="#faq">أسئلة</a></div></div></nav>
+<header class="hero" id="top"><div class="in hg">
+<div>
+<span class="tag">تطبيق مصري لكل اللي بيبيع أونلاين</span>
+<h1>كل أوردراتك<br><em>في جيبك.</em></h1>
+<p class="lead">سجّل الأوردر في ثواني، واعرف صافي مكسبك بجد بعد الشحن والمرتجع، وخلي التطبيق يحذرك من الزبون اللي بيرجّع الأوردرات قبل ما تشحنله.</p>
+<div class="ctas"><a class="btn" href="https://drive.google.com/file/d/1wrB1jqhmbBgUSezW3eHIvdFPSXeqdM9A/view" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>حمّل التطبيق ببلاش</a><a class="btn g" href="#install">إزاي أثبته؟</a></div>
+<div class="meta">للأندرويد · حجمه أقل من نص ميجا · شغال من غير نت</div>
+</div>
+<div class="phone" aria-hidden="true"><div class="scr">
+<div class="sh"><i>ب</i><div><small style="color:#6b7090">أهلاً بيك 👋</small><br><b>بيت الهاند ميد</b></div></div>
+<div class="card"><small>صافي ربحك في ديسمبر</small><div class="n">4,860 <small>ج.م</small></div><div class="bars"><span style="height:90%"></span><span style="height:40%"></span><span style="height:70%"></span><span style="height:30%"></span><span style="height:55%"></span><span style="height:80%"></span><span style="height:20%"></span><span style="height:60%"></span><span style="height:45%"></span><span style="height:75%"></span></div></div>
+<div class="row"><span class="a" style="background:#ffe9e1;color:#ff5a2c">م</span><span class="t"><b>منة أحمد</b><small>فستان كتان · القاهرة</small></span><span class="ch" style="background:#ffe9e1;color:#e0571f">جديد</span></div>
+<div class="row"><span class="a" style="background:#e3e9ff;color:#2f5be0">ك</span><span class="t"><b>كريم سامي</b><small>تيشيرت · الإسكندرية</small></span><span class="ch" style="background:#e3e9ff;color:#2f5be0">اتشحن</span></div>
+<div class="row"><span class="a" style="background:#dff3ea;color:#0e8a5f">س</span><span class="t"><b>سارة محمود</b><small>شنطة · الجيزة</small></span><span class="ch" style="background:#dff3ea;color:#0e8a5f">اتسلم</span></div>
+<div class="row"><span class="a" style="background:#fde3e2;color:#d1302b">أ</span><span class="t"><b>أحمد علي <span class="ch" style="background:#fde3e2;color:#d1302b">خطر</span></b><small>رجّع أوردر قبل كده</small></span><span class="ch" style="background:#fde3e2;color:#d1302b">مرتجع</span></div>
+</div></div>
+</div></header>
+<section class="band" id="features"><div class="in">
+<h2>كل اللي البيدج بتاعتك محتاجاه</h2>
+<p class="sub">مصمم مخصوص للي بيبيع على فيسبوك وإنستجرام وواتساب في مصر.</p>
+<div class="feats">
+<div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18M7 15l4-4 3 3 6-6"/></svg></div><h3>مكسبك الحقيقي</h3><p>بيخصم تكلفة المنتج والشحن والمرتجعات، ويقولك كسبت كام بجد الشهر ده.</p></div>
+<div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>حماية من المرتجع</h3><p>أول ما تكتب رقم زبون رجّع قبل كده، يطلعلك تحذير أحمر عشان تاخد الشحن مقدم.</p></div>
+<div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.6-4.5a8.4 8.4 0 1 1 15.4-4.4z"/></svg></div><h3>واتساب بدوسة</h3><p>رسالة تأكيد، رسالة شحن، وفاتورة جاهزة بتتبعت للزبون في ثانية.</p></div>
+<div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></svg></div><h3>بيفتكر كل حاجة</h3><p>الزبون القديم بياناته بتتملي لوحدها، ومصاريف الشحن محفوظة لكل محافظة من الـ27.</p></div>
+</div>
+</div></section>
+<section class="band" id="install" style="background:var(--sf)"><div class="in">
+<h2>التثبيت في 3 خطوات</h2>
+<p class="sub">التطبيق ملف APK للأندرويد، بيتثبت في أقل من دقيقة.</p>
+<div class="steps">
+<div class="st"><h3>حمّل الملف</h3><p>دوس على «حمّل التطبيق»، وهيفتحلك جوجل درايف. دوس على زرار التحميل ⬇️.</p></div>
+<div class="st"><h3>اسمح بالتثبيت</h3><p>لو الموبايل سألك، اختار «السماح من هذا المصدر». ده طبيعي في أي تطبيق مش من جوجل بلاي.</p></div>
+<div class="st"><h3>افتح وابدأ</h3><p>اكتب اسم البيدج بتاعتك، وسجّل أول أوردر. خلاص كده!</p></div>
+</div>
+</div></section>
+<section class="band" id="pricing"><div class="in">
+<h2>ابدأ ببلاش</h2>
+<p class="sub">جرّب براحتك، ولما شغلك يكبر اشترك.</p>
+<div class="prices">
+<div class="pr"><h3>مجاني</h3><div class="p">0 <span>ج.م</span></div><ul><li>30 أوردر كل شهر</li><li>حساب المكسب الصافي</li><li>القائمة السودا والتحذيرات</li><li>رسايل وفواتير واتساب</li></ul></div>
+<div class="pr pro"><h3>دفتري برو 👑</h3><div class="p">99 <span>ج.م / شهر</span></div><ul><li>أوردرات بلا حدود</li><li>كل مميزات النسخة المجانية</li><li>دعم مباشر على واتساب</li></ul><div class="note">الدفع فودافون كاش أو إنستاباي على <span class="ltr">01009688529</span>، والتفعيل بكود بيوصلك على واتساب.</div></div>
+</div>
+</div></section>
+<section class="band" id="faq" style="background:var(--sf)"><div class="in faq">
+<h2>أسئلة بتتكرر</h2>
+<details><summary>بياناتي بتتحفظ فين؟</summary><p>على موبايلك إنت بس، محدش غيرك يقدر يشوفها. وفيه نسخة احتياطية من جوه التطبيق تقدر تبعتها لنفسك على واتساب.</p></details>
+<details><summary>محتاج نت عشان يشتغل؟</summary><p>لأ، التطبيق شغال من غير نت. النت بس لما تبعت رسالة واتساب.</p></details>
+<details><summary>لو غيرت موبايلي هخسر أوردراتي؟</summary><p>لأ. خد نسخة احتياطية من «المزيد» ← «نسخة احتياطية»، والصقها في الموبايل الجديد، وكل حاجة هترجع.</p></details>
+<details><summary>بيشتغل على آيفون؟</summary><p>لسه للأندرويد بس.</p></details>
+<details><summary>إزاي أشترك في برو؟</summary><p>من جوه التطبيق: «المزيد» ← «دفتري برو». حوّل 99 جنيه، وابعت صورة التحويل على واتساب، وهيوصلك كود التفعيل.</p></details>
+</div></section>
+<section class="band final"><div class="in">
+<h2>جاهز تنظم شغلك؟</h2>
+<p>انضم للبياعين اللي بطّلوا الكشكول وبقوا عارفين مكسبهم بالمليم.</p>
+<a class="btn" href="https://drive.google.com/file/d/1wrB1jqhmbBgUSezW3eHIvdFPSXeqdM9A/view" rel="noopener">حمّل دفتري ببلاش</a>
+</div></section>
+<footer><div class="in"><span>© 2026 دفتري</span><span>للتواصل واتساب: <a class="ltr" href="https://wa.me/201009688529">01009688529</a></span></div></footer>
+<script data-goatcounter="https://daftary.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>document.querySelectorAll('a[href*="drive.google.com"]').forEach(function(a){a.addEventListener('click',function(){try{window.goatcounter&&window.goatcounter.count({path:'download-apk',title:'APK download',event:true})}catch(e){}})});</script>
+</body>
+</html>
